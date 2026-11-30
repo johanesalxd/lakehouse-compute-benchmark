@@ -140,7 +140,8 @@ Staged variants (Passes `1–6`) execute the exact same 4 pipeline stages (`SPEC
 │   ├── 01_medallion_spark_standard.ipynb    # Dataproc Standard Spark execution & telemetry
 │   ├── 02_medallion_spark_lightning.ipynb   # Dataproc Lightning Base + NQE execution & plan inspection
 │   ├── 03_medallion_bigquery_bigframes.ipynb# BigFrames 2.x (BigLake GCS + Native BQ) + slot check
-│   └── 04_benchmark_summary_and_tco.ipynb   # Parity audit, performance charts, and TCO calculator
+│   ├── 04_benchmark_summary_and_tco.ipynb   # Parity audit, performance charts, and TCO calculator
+│   └── 05_storage_compute_matrix_walkthrough.ipynb # Self-contained BigQuery Studio 4x4 storage x compute walkthrough
 └── results/
     └── sample_benchmark_runs.jsonl          # Tracked synthetic dry-run telemetry for offline testing
 ```
